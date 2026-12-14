@@ -1,0 +1,11 @@
+services:
+  calc-op:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - calc_data:/var/www/html/data
+    restart: unless-stopped
+
+volumes:
+  calc_data:
